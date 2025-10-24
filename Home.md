@@ -6,6 +6,8 @@ The entire repo is under deployment and structuration, so please be patient.
 
 It's main purpose is to kickstart beginners and passionate coders to a better efficiency in the use of micro-controllers.
 
+I tried and tested so many things on this subject that I have to share it here.  
+
 I started using **Atmel AVR** a while before the arrival of Arduino. 
 
 I was using **ATtiny2313** and **ATmega168** and uploaded the code with **AVRdude** on a home-made dapa adapter. Yes Direct Access Parralel Port ;-)
@@ -23,7 +25,7 @@ So basically it goes like this:
 * CODE in C using libc-avr
 * Upload using AVRdude
 * Put it all in a make file
-* Use Python to talk communicate
+* Use Python to communicate
 * Make some "clicky pointy" stuff with the QT toolkit.
 
  Thank you for reading. I'll get more in detail on the choices and implications while adding topics:
